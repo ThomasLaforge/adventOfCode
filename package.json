@@ -3,15 +3,18 @@
   "version": "1.0.0",
   "description": "",
   "main": "dist/index.js",
+  "type": "module",
   "scripts": {
     "start": "tsc && node dist/index.js",
-    "dev": "tsc -w && node dist/index.js --watch",
+    "dev": "vite-node --watch src/index.ts",
     "test": "vitest"
   },
   "author": "",
   "license": "ISC",
   "devDependencies": {
+    "@types/node": "^20.10.2",
     "typescript": "^5.3.2",
+    "vite-node": "^0.34.6",
     "vitest": "^0.34.6"
   }
 }
