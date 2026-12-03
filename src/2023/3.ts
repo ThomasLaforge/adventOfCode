@@ -171,7 +171,7 @@ while(lineIndex < input.length){
     lineIndex++
 }
 
-console.log('symbols', symbols.slice(0, 10))
+// console.log('symbols', symbols.slice(0, 10))
 
 // Get numbers
 interface INumberPosition {
@@ -252,7 +252,7 @@ const res = numbers.reduce((sum, num) => {
 }, 0)
 
 // console.log('datas', symbols.slice(0, 10), numbers.slice(0, 10))
-console.log('res', res)
+// console.log('res', res)
 
 // -----------------------------------------------------------------------------------------------
 // -------------                          PARTIE 2                                   -------------
@@ -296,4 +296,4 @@ const res2 = gearsNumbers.reduce((sum, gNumbers) => {
     return sum + toAdd
 }, 0)
 
-console.log('res', res2)
+// console.log('res', res2)

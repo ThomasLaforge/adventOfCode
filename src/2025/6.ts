@@ -3,7 +3,6 @@ import * as fs from "node:fs/promises";
 export const exoSixPartOne = async (filePath: string) => {
   const data = await fs.readFile(filePath, "utf8");
   const lines = data.split("\n");
-  console.log("lines", lines.length);
   const numbers = lines.slice(0, lines.length - 1).map((line) =>
     line
       .split(" ")
@@ -14,8 +13,6 @@ export const exoSixPartOne = async (filePath: string) => {
     .split(" ")
     .filter((o) => o.trim() != "");
 
-  console.log("numbers", numbers);
-  console.log("operators", operators);
 
   let sum = 0;
   operators.forEach((op, i) => {
@@ -63,7 +60,6 @@ export const exoSixPartTwo = async (filePath: string) => {
     }
   }
 
-  console.log("numbers", numbers);
 
   const operators = lines[lines.length - 1]
     .split(" ")

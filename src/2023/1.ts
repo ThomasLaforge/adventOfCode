@@ -1057,7 +1057,7 @@ export function exerciseOnePartOneForStudents(input: string[]) {
     }
 
     const lineNumber = dizaine * 10 + unite;
-    console.log("line number", lineNumber);
+    // console.log("line number", lineNumber);
     sum += lineNumber;
   }
 

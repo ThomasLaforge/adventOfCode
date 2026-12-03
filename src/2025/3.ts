@@ -213,11 +213,11 @@ export const exoThreePartOne = (data: string[]) => {
 
   data.forEach((d) => {
     const numbers = d.split("").map((strNum) => parseInt(strNum));
-    console.log("numbers", numbers);
+    // console.log("numbers", numbers);
     const max = Math.max(...numbers.slice(0, numbers.length - 1));
     const firstMaxIndex = numbers.findIndex((n) => n === max);
     const secondMax = Math.max(...numbers.slice(firstMaxIndex + 1));
-    console.log("max et secondMax", max, secondMax);
+    // console.log("max et secondMax", max, secondMax);
     sum += max * 10 + secondMax;
   });
 
@@ -230,19 +230,19 @@ export const exoThreePartTwo = (data: string[]) => {
   let sum = 0;
 
   data.forEach((d) => {
-    console.log("line", d);
+    // console.log("line", d);
     let numbers = d.split("").map((strNum) => parseInt(strNum));
     let numsToKeep = numbers.slice(numbers.length - BATTERY_SIZE);
     numbers = numbers.slice(0, numbers.length - BATTERY_SIZE);
-    console.log("initial nums to keep", numbers.join(""), numsToKeep.join(""));
+    // console.log("initial nums to keep", numbers.join(""), numsToKeep.join(""));
 
     let j = 0;
 
     while (numbers.length > 0) {
-      console.log("boucle", numbers.join(""), numsToKeep.join(""));
+      // console.log("boucle", numbers.join(""), numsToKeep.join(""));
       const maxToCheck = Math.max(...numbers);
       const indexMax = numbers.findIndex((e) => e === maxToCheck);
-      console.log("maxToCheck", maxToCheck);
+      // console.log("maxToCheck", maxToCheck);
       if (maxToCheck > Math.min(...numsToKeep.slice(j + 1))) {
         let indexSmallBeforeBigger = j;
         let min = numsToKeep[j];
@@ -254,7 +254,7 @@ export const exoThreePartTwo = (data: string[]) => {
             break;
           }
         }
-        console.log("min and index", min);
+        // console.log("min and index", min);
 
         numsToKeep = [
           ...numsToKeep.slice(0, indexSmallBeforeBigger),
@@ -269,7 +269,7 @@ export const exoThreePartTwo = (data: string[]) => {
     }
 
     let toAdd = parseInt(numsToKeep.join(""));
-    console.log("res to add", toAdd);
+    // console.log("res to add", toAdd);
 
     sum += toAdd;
   });

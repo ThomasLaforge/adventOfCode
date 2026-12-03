@@ -8,7 +8,7 @@ export function getExo6PartOne(input: string[]){
         .split(" ")
         .filter(e => e !== "")
         .map(Number);
-    console.log(times, distances);
+    // console.log(times, distances);
 
     const res = times.reduce((acc, t, index) => {
         let nbPossibilities = 0;
@@ -22,7 +22,7 @@ export function getExo6PartOne(input: string[]){
         return acc * nbPossibilities;
     }, 1)
 
-    console.log(res);
+    // console.log(res);
 
     return res
 }
@@ -44,7 +44,7 @@ export function getExo6PartTwo(input: string[]){
     const distances = [
         alldistances.reduce((acc, t) => parseInt((acc === 0 ? "" : acc.toString()) + t.toString()), 0)
     ]
-    console.log(times, distances);
+    // console.log(times, distances);
 
     const res = times.reduce((acc, t, index) => {
         let nbPossibilities = 0;
@@ -58,7 +58,7 @@ export function getExo6PartTwo(input: string[]){
         return acc * nbPossibilities;
     }, 1)
 
-    console.log(res);
+    // console.log(res);
 
     return res
 }

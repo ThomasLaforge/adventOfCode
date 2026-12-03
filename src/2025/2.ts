@@ -45,7 +45,7 @@ export const exoTwoPartTwo = (input: string): number => {
             parts[k] = numAsStr.slice(k * j, (k + 1) * j);
           }
           if (parts.filter((p) => p === parts[0]).length === parts.length) {
-            console.log("num invalid", i);
+            // console.log("num invalid", i);
             invalids.push(i);
           }
         }

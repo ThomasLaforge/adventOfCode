@@ -1230,7 +1230,7 @@ export const exoFivePartOne = (dataFrames: string[], data: string[]) => {
     i++;
   }
 
-  console.log({ intervals });
+  // console.log({ intervals });
 
   const ids = data.map((e) => parseInt(e));
   ids.sort((a, b) => a - b);
@@ -1240,7 +1240,7 @@ export const exoFivePartOne = (dataFrames: string[], data: string[]) => {
       return id >= inter.start && id <= inter.end;
     });
     if (!isBeetween) {
-      console.log("is fresh", id, isBeetween);
+      // console.log("is fresh", id, isBeetween);
       count++;
     }
   });
