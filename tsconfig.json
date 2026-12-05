@@ -4,6 +4,8 @@
     "esModuleInterop": true,
     "outDir": "dist",
     "target": "ES2022",
+    "lib": ["ES2023"],
+    "types": ["node"],
     "strict": true,
     "rootDir": "src",
     "noEmitOnError": true

@@ -1,8 +1,8 @@
-import { exerciceThreePartOne, exerciceThreePartTwo } from './2026/3.js'
+import { exerciceFourPartOne } from './2026/4.js'
 
 const main = async () => {
-  // console.log(await exoSixPartTwo("./src/2025/datas/6.txt"));
-  console.log(exerciceThreePartTwo());
+  console.log(await exerciceFourPartOne("./src/2026/data/4.txt"));
+  // console.log(exerciceThreePartTwo());
 };
 
 main();

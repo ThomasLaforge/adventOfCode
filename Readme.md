@@ -4,7 +4,8 @@ Solutions en TypeScript, rangées par année dans `src/`. Le numéro du fichier 
 
 ## Installation
 
-Avec Node.js et npm installés, ouvre un terminal à la racine du dépôt.
+Avec Node.js 20 ou plus et npm installés, ouvre un terminal à la racine du dépôt.
+Si tu utilises nvm, lance nvm install puis nvm use depuis la racine du projet.
 
 ```sh
 npm ci
@@ -16,7 +17,7 @@ npm ci
 npm start
 ```
 
-Cette commande compile puis exécute [src/index.ts](src/index.ts). Le programme affiche actuellement le résultat de la deuxième partie du jour 1 de 2026.
+Cette commande compile puis exécute [src/index.ts](src/index.ts).
 
 Pour lancer un autre exercice, change l'import et l'appel dans `src/index.ts`. Utilise l'extension `.js` dans les imports relatifs, car Node.js exécute les fichiers compilés dans `dist/`.
 
