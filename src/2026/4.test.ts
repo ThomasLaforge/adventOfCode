@@ -14,6 +14,11 @@ describe("2026 - jour 4", () => {
       test("miss more rgb", () => {
         expect(isPatternPossible("rgbrgbr", "rgb")).toBe(true);
       });
+
+      test("reuse the color learned from a later block", () => {
+        expect(isPatternPossible("r?rb", "r?")).toBe(true);
+        expect(isPatternPossible("r?rbrg", "r?")).toBe(false);
+      });
     });
 
     describe("examples", () => {
